@@ -1,0 +1,6 @@
+{
+  "name": "Elegance Africa",
+  "description": "Une marque de luxe africaine moderne mêlant héritage culturel traditionnel et minimalisme contemporain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
